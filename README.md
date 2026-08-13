@@ -1,0 +1,1 @@
+# hard_level_SQL_second_ASSIGNMENT
